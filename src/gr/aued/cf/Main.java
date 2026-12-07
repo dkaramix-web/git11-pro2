@@ -6,7 +6,7 @@ public class Main {
         int b = 20;
         int sum = 0;
 
-        System.out.println(sum(a,b));
+        System.out.print(sum(a,b));
     }
     public  static  int sum(int a,int b){
        return a+b;
