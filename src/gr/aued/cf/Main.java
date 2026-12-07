@@ -5,6 +5,8 @@ public class Main {
         int a = 5;
         int b = 20;
         int sum = 0;
+
+        System.out.println(sum(a,b));
     }
     public  static  int sum(int a,int b){
        return a+b;
