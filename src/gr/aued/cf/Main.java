@@ -9,8 +9,8 @@ public class Main {
         System.out.print(sum(a,b));
     }
     public  static  int sum(int a,int b){
-       return a+b;
+       return a-b;
 
-    }
+    }git
 }
 
